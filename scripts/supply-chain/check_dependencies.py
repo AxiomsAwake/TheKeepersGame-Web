@@ -70,7 +70,7 @@ def metadata(url):
 
 def npm_hooks(manifest):
     scripts = manifest.get("scripts", {})
-    return {"preinstall", "install", "postinstall", "prepare", "prepublish"} & scripts.keys()
+    return {"preinstall", "install", "postinstall"} & scripts.keys()
 
 
 def release_details(ecosystem, name, version):
